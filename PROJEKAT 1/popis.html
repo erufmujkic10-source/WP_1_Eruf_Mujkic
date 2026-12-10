@@ -1,46 +1,103 @@
-<html lang="en">
+<!DOCTYPE html>
+<html lang="bs">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>POPIS</title>
+    <link rel="icon" type="image/x-icon" href="css/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="izgled.css">
-    <link rel="shortcut icon" href="css/favicon.png" type="image/x-icon">
 </head>
 <body>
+<div class="page">
+    <header class="site-header">
+        <nav aria-label="Glavna navigacija">
+            <ul class="nav-left">
+                <li><a href="index.html">O kursevima</a></li>
+                <li><a href="popis.html" class="active">Popis kurseva</a></li>
+                <li><a href="raspored.html">Raspored kurseva</a></li>
+            </ul>
+            <div class="brand"><a href="index.html" aria-label="IPI Akademija - početna"><img src="css/favicon.png" alt="IPI Akademija logo"></a></div>
+            <button class="menu-toggle" aria-label="Meni" aria-expanded="false"><span></span></button>
+            <ul class="nav-right">
+                <li class="dropdown">
+                    <a href="studentfunzone.html">Student Fun Zone <span class="caret">&#9662;</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="studentfunzone/whiteboard/index.html">Whiteboard</a></li>
+                        <li><a href="studentfunzone/visionboard/index.html">Vision Board</a></li>
+                        <li><a href="studentfunzone/kanban/index1.html">Kanban ploča</a></li>
+                    </ul>
+                </li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <a href="index.html">
-        <img src="css/logo-ipi.png" alt="Kursevi IPI">
-    </a>
-
-    <article>
-
-    <h2>Popis kurseva</h2>
-
-<img src="css/tecajevi2.jpg" alt="Tecaj Popis"> 
-
-    <h3>Kursevi o osnovama upotrebe računara i Interneta</h3>
-    <ol type="1">
-        <li>Osnove računara (Windows)</li>
-        <li>Osnove komunikacija (Internet Explorer,Microsoft Outlook)</li>
-        <li>Obrada teksta (Word)</li>
-        <li>Proračunske tablice (Excel)</li>
-        <li>Upotreba baza podataka (Access)</li>
-        <li>Prezentacije (Power Point)</li>
-        <li>IT sigurnost</li>
-        <li>Online saradnja</li>
-    </ol>
-    <h3>Kursevi o <em>web </em>tehnologijama, izradi <em>web </em>stranica</h3>
-    <ol start="9">
-        <li>Uvod u HTML</li>
-        <li>Uvod u CSS</li>
-        <li>Osnove JavaScript</li>
-        <li>Uvod u XML</li>
-    </ol>
-
-    </article>
-
-    <hr>
-
-    <footer>Internacionalna poslovno-informaciona akademija Tuzla (IPI)</footer>
+    <main>
+    <section class="hero small">
+        <svg class="hero-waves" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <g fill="none" stroke-linecap="round">
+            <path d="M-20 430C120 360 220 470 360 410S560 330 700 400 980 470 1220 340" stroke="#FF3D8B" stroke-width="3" opacity=".9"/>
+            <path d="M-20 470C140 410 240 520 380 460S580 380 720 450 1000 520 1220 390" stroke="#FFFFFF" stroke-width="2" opacity=".35"/>
+            <path d="M-20 510C150 450 260 560 400 500S600 420 740 490 1020 560 1220 430" stroke="#FFFFFF" stroke-width="2" opacity=".2"/>
+            <path d="M-20 130C140 70 260 190 420 120S700 40 860 110 1100 160 1220 90" stroke="#FFFFFF" stroke-width="2" opacity=".15"/>
+        </g>
+        <circle cx="1040" cy="120" r="150" fill="#FF3D8B" opacity=".14"/>
+        <circle cx="120" cy="40" r="90" fill="#FFFFFF" opacity=".05"/>
+    </svg>
+        <h1>Popis<br><em>kurseva</em></h1>
+    </section>
+    <section class="section">
+        <img class="side-photo" src="slike/programer.jpg" alt="Polaznik na kursu">
+        <div class="course-group">
+            <span class="eyebrow">Grupa 1</span>
+            <h3>Kursevi o osnovama upotrebe računara i <em>Interneta</em></h3>
+            <ol class="course-grid" style="counter-reset:none">
+                <li class="course"><span class="num">1</span><span>Osnove računara (Windows)</span></li><li class="course"><span class="num">2</span><span>Osnove komunikacija (Internet Explorer, Microsoft Outlook)</span></li><li class="course"><span class="num">3</span><span>Obrada teksta (Word)</span></li><li class="course"><span class="num">4</span><span>Proračunske tablice (Excel)</span></li><li class="course"><span class="num">5</span><span>Upotreba baza podataka (Access)</span></li><li class="course"><span class="num">6</span><span>Prezentacije (Power Point)</span></li><li class="course"><span class="num">7</span><span>IT sigurnost</span></li><li class="course"><span class="num">8</span><span>Online saradnja</span></li>
+            </ol>
+        </div>
+        <div class="course-group">
+            <span class="eyebrow">Grupa 2</span>
+            <h3>Kursevi o <em>web</em> tehnologijama, izradi <em>web</em> stranica</h3>
+            <ol class="course-grid">
+                <li class="course"><span class="num">9</span><span>Uvod u HTML</span></li><li class="course"><span class="num">10</span><span>Uvod u CSS</span></li><li class="course"><span class="num">11</span><span>Osnove JavaScript</span></li><li class="course"><span class="num">12</span><span>Uvod u XML</span></li>
+            </ol>
+        </div>
+    </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <a class="logo-pill" href="index.html"><img src="css/logo-ipi.png" alt="Internacionalna poslovno-informaciona akademija Tuzla"></a>
+            </div>
+            <div>
+                <h4>Stranice</h4>
+                <ul>
+                    <li><a href="index.html">O kursevima</a></li>
+                    <li><a href="popis.html">Popis kurseva</a></li>
+                    <li><a href="raspored.html">Raspored kurseva</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Student Fun Zone</h4>
+                <ul>
+                    <li><a href="studentfunzone/whiteboard/index.html">Whiteboard</a></li>
+                    <li><a href="studentfunzone/visionboard/index.html">Vision Board</a></li>
+                    <li><a href="studentfunzone/kanban/index1.html">Kanban ploča</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Imate pitanja?</h4>
+                <p>Za sva pitanja vezana za kurseve obratite se na našu <em>e-mail</em> adresu.</p>
+                <a class="btn" href="mailto:edu@ipi-akademija.ba">edu@ipi-akademija.ba</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; Internacionalna poslovno-informaciona akademija Tuzla (IPI)</div>
+    </footer>
+</div>
+<script src="skripta.js"></script>
 </body>
 </html>
