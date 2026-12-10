@@ -55,7 +55,6 @@ canvas {
   touch-action: none;
   max-width: 90vw;
   max-height: 70vh;
-  /* Koristite elegantni kursor markera */
   cursor: url('marker.png') 0 30, auto;
 }
 

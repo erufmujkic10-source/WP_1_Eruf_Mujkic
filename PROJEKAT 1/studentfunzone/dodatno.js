@@ -39,7 +39,9 @@ document.getElementById("mailSend").addEventListener("click", () => {
 
     let tekst = "Pozdrav,\n\nŠaljem Vam sadržaj sa stranice: " + document.title + ".\n";
     const kolone = document.querySelectorAll(".column");
-    if (kolone.length) {
+    if (typeof window.sadrzajZaMail === "function") {
+        tekst += window.sadrzajZaMail();
+    } else if (kolone.length) {
         kolone.forEach(k => {
             tekst += "\n" + k.querySelector("h2").textContent + ":\n";
             k.querySelectorAll(".task").forEach(t => { tekst += "- " + t.textContent + "\n"; });

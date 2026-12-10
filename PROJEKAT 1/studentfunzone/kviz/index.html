@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Kviz</title>
+    <link rel="icon" type="image/x-icon" href="../../css/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../izgled.css">
+    <link rel="stylesheet" href="../zabava.css">
+</head>
+<body>
+<div class="page">
+    <header class="site-header">
+        <nav aria-label="Glavna navigacija">
+            <ul class="nav-left">
+                <li><a href="../../index.html">O kursevima</a></li>
+                <li><a href="../../popis.html">Popis kurseva</a></li>
+                <li><a href="../../raspored.html">Raspored kurseva</a></li>
+            </ul>
+            <div class="brand"><a href="../../index.html" aria-label="IPI Akademija - početna"><img src="../../css/favicon.png" alt="IPI Akademija logo"></a></div>
+            <button class="menu-toggle" aria-label="Meni" aria-expanded="false"><span></span></button>
+            <ul class="nav-right">
+                <li class="dropdown">
+                    <a href="../../studentfunzone.html" class="active">Student Fun Zone <span class="caret">&#9662;</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../../studentfunzone/whiteboard/index.html">Whiteboard</a></li>
+                        <li><a href="../../studentfunzone/visionboard/index.html">Vision Board</a></li>
+                        <li><a href="../../studentfunzone/kanban/index1.html">Kanban ploča</a></li>
+                        <li><a href="../../studentfunzone/bingo/index.html">Bingo Challenge</a></li>
+                        <li><a href="../../studentfunzone/kviz/index.html">Student Kviz</a></li>
+                    </ul>
+                </li>
+                <li><a href="../../kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+    <section class="hero small">
+        <svg class="hero-waves" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <g fill="none" stroke-linecap="round">
+            <path d="M-20 430C120 360 220 470 360 410S560 330 700 400 980 470 1220 340" stroke="#FF3D8B" stroke-width="3" opacity=".9"/>
+            <path d="M-20 470C140 410 240 520 380 460S580 380 720 450 1000 520 1220 390" stroke="#FFFFFF" stroke-width="2" opacity=".35"/>
+            <path d="M-20 510C150 450 260 560 400 500S600 420 740 490 1020 560 1220 430" stroke="#FFFFFF" stroke-width="2" opacity=".2"/>
+            <path d="M-20 130C140 70 260 190 420 120S700 40 860 110 1100 160 1220 90" stroke="#FFFFFF" stroke-width="2" opacity=".15"/>
+        </g>
+        <circle cx="1040" cy="120" r="150" fill="#FF3D8B" opacity=".14"/>
+        <circle cx="120" cy="40" r="90" fill="#FFFFFF" opacity=".05"/>
+    </svg>
+        <h1>Student <em>Kviz</em></h1>
+    </section>
+    <section class="section tool">
+        <span class="eyebrow">Student Fun Zone</span>
+        <div class="toolbar">
+            <button id="checkBtn">Provjerite odgovore</button>
+            <button id="resetBtn">Ispočetka</button>
+            <button id="pdfBtn">Snimi kao PDF</button>
+            <button id="mailBtn">Pošalji mailom</button>
+        </div>
+        <div class="game-intro">
+            <p>Dobrodošli u studentski kviz! Testirajte svoje znanje o HTML-u i osnovama weba.</p>
+        </div>
+        <div id="result" class="game-result" role="status" aria-live="polite"></div>
+        <form id="quizForm" class="quiz-container" onsubmit="return false">
+                <fieldset class="question-block" data-q="q1">
+                    <legend><span class="qnum">1</span>Koji HTML tag se koristi za kreiranje tablice?</legend>
+                    <label class="opt"><input type="radio" name="q1" value="a"><span>&lt;tab&gt;</span></label>
+                    <label class="opt"><input type="radio" name="q1" value="b"><span>&lt;table&gt;</span></label>
+                    <label class="opt"><input type="radio" name="q1" value="c"><span>&lt;tbl&gt;</span></label>
+                </fieldset>
+                <fieldset class="question-block" data-q="q2">
+                    <legend><span class="qnum">2</span>Koja od sljedećih svojstava pripadaju CSS-u? (Odaberi sve tačne)</legend>
+                    <label class="opt"><input type="checkbox" name="q2" value="a"><span>color</span></label>
+                    <label class="opt"><input type="checkbox" name="q2" value="b"><span>background-color</span></label>
+                    <label class="opt"><input type="checkbox" name="q2" value="c"><span>println</span></label>
+                    <label class="opt"><input type="checkbox" name="q2" value="d"><span>margin</span></label>
+                </fieldset>
+                <fieldset class="question-block" data-q="q3">
+                    <legend><span class="qnum">3</span>Čemu služi atribut &quot;href&quot; u HTML tagu &lt;a&gt;?</legend>
+                    <label class="opt"><input type="radio" name="q3" value="a"><span>Definira boju teksta</span></label>
+                    <label class="opt"><input type="radio" name="q3" value="b"><span>Određuje ciljnu URL adresu linka</span></label>
+                    <label class="opt"><input type="radio" name="q3" value="c"><span>Mijenja veličinu fonta</span></label>
+                </fieldset>
+                <fieldset class="question-block" data-q="q4">
+                    <legend><span class="qnum">4</span>Koji su validni nazivi vrsta unosa (type) za HTML element &lt;input&gt;? (Odaberi sve tačne)</legend>
+                    <label class="opt"><input type="checkbox" name="q4" value="a"><span>text</span></label>
+                    <label class="opt"><input type="checkbox" name="q4" value="b"><span>password</span></label>
+                    <label class="opt"><input type="checkbox" name="q4" value="c"><span>submit</span></label>
+                    <label class="opt"><input type="checkbox" name="q4" value="d"><span>textbox</span></label>
+                </fieldset>
+                <fieldset class="question-block" data-q="q5">
+                    <legend><span class="qnum">5</span>Koji znak se koristi u CSS-u za odabir elementa preko njegove klase (class)?</legend>
+                    <label class="opt"><input type="radio" name="q5" value="a"><span># (hash)</span></label>
+                    <label class="opt"><input type="radio" name="q5" value="b"><span>. (tačka)</span></label>
+                    <label class="opt"><input type="radio" name="q5" value="c"><span>* (zvjezdica)</span></label>
+                </fieldset>
+        </form>
+    </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <a class="logo-pill" href="../../index.html"><img src="../../css/logo-ipi.png" alt="Internacionalna poslovno-informaciona akademija Tuzla"></a>
+            </div>
+            <div>
+                <h4>Stranice</h4>
+                <ul>
+                    <li><a href="../../index.html">O kursevima</a></li>
+                    <li><a href="../../popis.html">Popis kurseva</a></li>
+                    <li><a href="../../raspored.html">Raspored kurseva</a></li>
+                    <li><a href="../../kontakt.html">Kontakt</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Student Fun Zone</h4>
+                <ul>
+                    <li><a href="../../studentfunzone/whiteboard/index.html">Whiteboard</a></li>
+                    <li><a href="../../studentfunzone/visionboard/index.html">Vision Board</a></li>
+                    <li><a href="../../studentfunzone/kanban/index1.html">Kanban ploča</a></li>
+                    <li><a href="../../studentfunzone/bingo/index.html">Bingo Challenge</a></li>
+                    <li><a href="../../studentfunzone/kviz/index.html">Student Kviz</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Imate pitanja?</h4>
+                <p>Za sva pitanja vezana za kurseve obratite se na našu <em>e-mail</em> adresu.</p>
+                <a class="btn" href="mailto:edu@ipi-akademija.ba">edu@ipi-akademija.ba</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; Internacionalna poslovno-informaciona akademija Tuzla (IPI)</div>
+    </footer>
+</div>
+<script src="javascript.js"></script>
+<script src="../dodatno.js"></script>
+<script src="../../skripta.js"></script>
+</body>
+</html>
