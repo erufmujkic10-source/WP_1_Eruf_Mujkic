@@ -1,0 +1,126 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #444444;
+    background-color: #ffffff;
+    line-height: 1.5;
+}
+
+body > a img {
+    max-width: 450px;
+    height: auto;
+    margin: 15px 0 15px 40px;
+    display: block;
+}
+
+nav {
+    background-color: #c00000;
+    width: 100%;
+}
+
+nav ol {
+    list-style-type: none !important; 
+    margin: 0;
+    padding: 0 0 0 40px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav li {
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    padding: 12px 20px;
+}
+
+nav a:hover {
+    background-color: #a00000;
+}
+
+article {
+    max-width: 1100px;
+    margin: 30px auto 50px 40px;
+    position: relative;
+}
+
+article h3 {
+    color: #c00000;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+article img {
+    float: right;
+    width: 320px;
+    height: auto;
+    margin: 0 40px 20px 20px;
+    padding: 4px;
+    border: 1px solid #cccccc;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+article a {
+    color: #c00000;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+article ul {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    padding-left: 30px;
+}
+
+article li {
+    margin-bottom: 5px;
+}
+
+hr {
+    display: none; 
+}
+
+footer {
+    background-color: #777777;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 13px;
+    margin-top: 50px;
+    width: 100%;
+}
+
+/* Padajući meni - Student Fun Zone */
+nav li.dropdown {
+    position: relative;
+}
+
+nav ol li.dropdown ul.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    background-color: #c00000;
+    z-index: 1000;
+}
+
+nav li.dropdown:hover > ul.dropdown-menu,
+nav li.dropdown:focus-within > ul.dropdown-menu {
+    display: block;
+}
+
+nav ul.dropdown-menu a {
+    white-space: nowrap;
+}
